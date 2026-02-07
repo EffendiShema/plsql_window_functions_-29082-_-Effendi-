@@ -1,0 +1,1 @@
+# plsql_window_functions_-29082-_-Effendi-
